@@ -19,5 +19,10 @@ export default function decorate(block) {
     moveInstrumentation(img, optimizedPic.querySelector('img'));
     img.closest('picture').replaceWith(optimizedPic);
   });
+<<<<<<< HEAD
   block.replaceChildren(ul);
+=======
+  block.textContent = '';
+  block.append(ul);
+>>>>>>> c1acb68 (Initial commit)
 }
